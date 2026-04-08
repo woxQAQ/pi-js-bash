@@ -1,5 +1,11 @@
 {
   "name": "pi-js-bash-extension",
+  "version": "0.1.0",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
 }
