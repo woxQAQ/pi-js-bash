@@ -1,0 +1,5 @@
+{
+  "name": "pi-js-bash-extension",
+  "private": true,
+  "type": "module"
+}
